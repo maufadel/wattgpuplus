@@ -1,0 +1,6 @@
+region,location,provider,grid_gco2_per_kwh,year,source,accessed
+us-east4,Northern Virginia,Google Cloud,343,2025,https://cloud.google.com/sustainability/region-carbon,2026-10-24
+us-west1,Oregon,Google Cloud,98,2025,https://cloud.google.com/sustainability/region-carbon,2026-10-24
+europe-west3,Frankfurt,Google Cloud,276,2025,https://cloud.google.com/sustainability/region-carbon,2026-10-24
+europe-north1,Finland,Google Cloud,30,2025,https://cloud.google.com/sustainability/region-carbon,2026-10-24
+asia-south1,Mumbai,Google Cloud,598,2025,https://cloud.google.com/sustainability/region-carbon,2026-10-24
