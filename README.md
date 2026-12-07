@@ -30,7 +30,7 @@ Two downloads happen on first use:
 | `gpu_specs.csv` | GPU specifications from the manufacturer datasheets, as collected by the TechPowerUp GPU database, indexed by the `nvidia-smi` name; the H100 is the H100 NVL 94 GB |
 | `llm_features.csv` | LLM features from the Hugging Face model configurations, indexed by model ID |
 | `genz_predictions.csv`, `genz_itl_by_batch.csv`, `genz_mlenergy.csv` | Predictions of the GenZ baseline |
-| `azure_conv_2024_per_minute.csv` | Azure LLM inference trace (conversation, 12-18 May 2024) from the Azure Public Dataset (Microsoft), aggregated per minute |
+| `azure_conv_2024_per_minute.csv` | Azure LLM inference trace 2024 (conversation, 12-18 May 2024) from the [Azure Public Dataset](https://github.com/Azure/AzurePublicDataset/blob/master/AzureLLMInferenceDataset2024.md) (Microsoft; Stojkovic et al., DynamoLLM, HPCA 2025), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modified: we aggregated the requests and tokens per minute |
 | `cloud_region_carbon.csv` | Google Cloud 2025 grid carbon intensity of five regions, from Google's published region data |
 
 Per-run targets in `wattcounts_runs.csv` and `load_tests.csv`, computed from the raw measurement traces:
@@ -52,4 +52,6 @@ Falcon Mamba models. The raw power and latency traces will be released with the 
 ## License
 
 Code: Apache License 2.0 (`LICENSE`). Data in `data/` produced by the authors (the run, load-test, feature and GenZ
-files): CC BY 4.0. The Azure trace and the Google Cloud carbon intensities remain under the terms of their sources.
+files): CC BY 4.0. The Azure trace remains under CC BY 4.0 (Microsoft) and the Google Cloud carbon intensities under the terms of their
+source. `genz_mlenergy.csv` holds our GenZ predictions for the ML.ENERGY run configurations; no ML.ENERGY measurements
+are included.
